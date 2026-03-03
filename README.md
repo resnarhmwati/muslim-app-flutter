@@ -119,7 +119,7 @@ lib/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/ibadahku.git
+git clone https://github.com/resnarhmwati/muslim-app-flutter.git
 ```
 
 ### 2️⃣ Install Dependencies
